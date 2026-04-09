@@ -2,6 +2,8 @@
 import { useState } from "react";
 /* Import the ThemeToggle component */
 import ThemeToggle from "./ThemeToggle";
+/* Import the logo image */
+import logo from "@/assets/logo.png";
 /* Import the Menu and X icons for mobile hamburger menu */
 import { Menu, X } from "lucide-react";
 
