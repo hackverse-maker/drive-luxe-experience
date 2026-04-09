@@ -27,8 +27,10 @@ const Header = () => {
       {/* Container to center and constrain content width */}
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
         {/* Logo text — uses serif heading font and gold colour */}
-        <a href="#home" className="font-heading text-xl font-bold text-primary">
-          EliteCar Rentals
+        {/* Logo image linking to the home section */}
+        <a href="#home" className="flex items-center">
+          {/* Display the uploaded logo image */}
+          <img src={logo} alt="EliteCar Rentals logo" className="h-12 w-auto" />
         </a>
 
         {/* Desktop navigation links — hidden on mobile */}
